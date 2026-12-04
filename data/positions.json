@@ -22,8 +22,8 @@
       "ticker": "TSLA",
       "name": "Tesla",
       "type": "stock",
-      "units": 52,
-      "cost": 14079.07,
+      "units": 42,
+      "cost": 11371.56,
       "yahoo": "TSLA",
       "lastPrice": 403.82,
       "lastPriceAt": "2026-11-02T21:00:01.000Z"
@@ -88,7 +88,7 @@
       "ticker": "Cash",
       "name": "Laisvi pinigai",
       "type": "cash",
-      "value": 1247.38
+      "value": 5496.29
     },
     {
       "id": "bmnr",
