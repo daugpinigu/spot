@@ -88,7 +88,7 @@
       "ticker": "Cash",
       "name": "Laisvi pinigai",
       "type": "cash",
-      "value": 5501.48
+      "value": 4461.25
     },
     {
       "id": "bmnr",
@@ -447,6 +447,15 @@
       "yahoo": "IREN",
       "lastPrice": 22.02,
       "lastPriceAt": "2026-11-02T21:00:02.000Z"
+    },
+    {
+      "id": "nvd3",
+      "ticker": "NVD3",
+      "name": "Leverage Shares 3x NVIDIA (LSE, USD)",
+      "type": "etf",
+      "yahoo": "NVD3.L",
+      "units": 21,
+      "cost": 1038.45
     }
   ]
 }
