@@ -88,7 +88,7 @@
       "ticker": "Cash",
       "name": "Laisvi pinigai",
       "type": "cash",
-      "value": 4461.25
+      "value": 5255.47
     },
     {
       "id": "bmnr",
@@ -272,17 +272,6 @@
       "coingecko": "solana",
       "lastPrice": 93.32300585751467,
       "lastPriceAt": "2026-11-03T13:36:52.000Z"
-    },
-    {
-      "id": "amz3",
-      "ticker": "AMZ3",
-      "name": "Leverage Shares 3x Amazon (LSE, USD)",
-      "type": "etf",
-      "units": 100,
-      "cost": 689.5,
-      "yahoo": "AMZ3.L",
-      "lastPrice": 6.92,
-      "lastPriceAt": "2026-11-03T09:25:03.000Z"
     },
     {
       "id": "link",
