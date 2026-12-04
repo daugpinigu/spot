@@ -66,8 +66,8 @@
       "ticker": "SOFI",
       "name": "SoFi Technologies",
       "type": "stock",
-      "units": 500,
-      "cost": 9751.5,
+      "units": 800,
+      "cost": 13759.5,
       "yahoo": "SOFI",
       "lastPrice": 16.6,
       "lastPriceAt": "2026-11-02T21:00:01.000Z"
@@ -88,7 +88,7 @@
       "ticker": "Cash",
       "name": "Laisvi pinigai",
       "type": "cash",
-      "value": 5255.47
+      "value": 1247.38
     },
     {
       "id": "bmnr",
