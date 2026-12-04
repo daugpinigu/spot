@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-03T13:37:40.616Z",
+  "updated": "2026-12-04T12:03:28.000Z",
   "currency": "USD",
   "quotesApi": "https://spot-api-two.vercel.app/api/quotes",
   "deposits": [
@@ -55,8 +55,8 @@
       "ticker": "NVDA",
       "name": "NVIDIA",
       "type": "stock",
-      "units": 35,
-      "cost": 6240,
+      "units": 30,
+      "cost": 5348.57,
       "yahoo": "NVDA",
       "lastPrice": 202.06,
       "lastPriceAt": "2026-11-02T21:00:01.000Z"
@@ -88,7 +88,7 @@
       "ticker": "Cash",
       "name": "Laisvi pinigai",
       "type": "cash",
-      "value": 4463.6
+      "value": 5501.48
     },
     {
       "id": "bmnr",
