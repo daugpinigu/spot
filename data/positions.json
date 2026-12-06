@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04T12:03:28.000Z",
+  "updated": "2026-12-06T13:40:38.516Z",
   "currency": "USD",
   "quotesApi": "https://spot-api-two.vercel.app/api/quotes",
   "deposits": [
@@ -13,6 +13,11 @@
     {
       "id": "dmw0qfz37",
       "date": "2026-11-03",
+      "amount": 1200
+    },
+    {
+      "id": "dmxbw2wok",
+      "date": "2026-12-06",
       "amount": 1200
     }
   ],
@@ -88,7 +93,7 @@
       "ticker": "Cash",
       "name": "Laisvi pinigai",
       "type": "cash",
-      "value": 5496.29
+      "value": 6696.29
     },
     {
       "id": "bmnr",
