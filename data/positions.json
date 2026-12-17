@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17T20:05:20.161Z",
+  "updated": "2026-12-17T20:05:20.220Z",
   "currency": "USD",
   "quotesApi": "https://spot-api-two.vercel.app/api/quotes",
   "deposits": [
@@ -76,8 +76,8 @@
       "ticker": "SOFI",
       "name": "SoFi Technologies",
       "type": "stock",
-      "units": 800,
-      "cost": 13759.5,
+      "units": 1200,
+      "cost": 18699.3,
       "yahoo": "SOFI",
       "lastPrice": 16.6,
       "lastPriceAt": "2026-11-02T21:00:01.000Z"
@@ -98,7 +98,7 @@
       "ticker": "Cash",
       "name": "Laisvi pinigai",
       "type": "cash",
-      "value": 9796.29
+      "value": 4854.49
     },
     {
       "id": "bmnr",
