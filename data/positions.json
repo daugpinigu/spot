@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17T20:05:20.220Z",
+  "updated": "2026-12-17T20:05:20.276Z",
   "currency": "USD",
   "quotesApi": "https://spot-api-two.vercel.app/api/quotes",
   "deposits": [
@@ -87,8 +87,8 @@
       "ticker": "HOOD",
       "name": "Robinhood",
       "type": "stock",
-      "units": 60,
-      "cost": 3376,
+      "units": 90,
+      "cost": 5364.7,
       "yahoo": "HOOD",
       "lastPrice": 83.84,
       "lastPriceAt": "2026-11-02T21:00:02.000Z"
@@ -98,7 +98,7 @@
       "ticker": "Cash",
       "name": "Laisvi pinigai",
       "type": "cash",
-      "value": 4854.49
+      "value": 2864.79
     },
     {
       "id": "bmnr",
